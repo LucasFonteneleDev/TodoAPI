@@ -39,10 +39,10 @@ namespace TodoAPI.Migrations
                         .HasColumnType("text");
 
                     b.Property<DateTime>("data_cadastro")
-                        .HasColumnType("timestamp with time zone");
+                        .HasColumnType("timestamp without time zone");
 
                     b.Property<DateTime>("data_update")
-                        .HasColumnType("timestamp with time zone");
+                        .HasColumnType("timestamp without time zone");
 
                     b.HasKey("Id");
 
